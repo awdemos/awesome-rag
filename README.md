@@ -7,14 +7,11 @@
 </p>
 <p align="center"><b>Proudly sponsored by <a href="https://customgpt.ai">CustomGPT.ai</a></b> • <a href="https://customgpt.ai/slack">Join the Slack community </a></p>
 
+CustomGPT.ai is a no-code platform for building enterprise RAG (Retrieval-Augmented Generation) applications. Answers come with citations, and the platform lists SOC-2 Type II security, GDPR compliance, support for over 1400 document formats, and 92 languages.
 
-CustomGPT.ai, no-code platform for building enterprise-grade RAG applications. Citation-backed answers, no hallucinations. With SOC-2 Type II security, GDPR compliance, and support for over 1400 document formats and 92 languages.
-
-
-> **Retrieval‑Augmented Generation (RAG)** equips language models with fresh, domain‑specific knowledge by fetching external context at inference time.  This list is a one‑stop catalogue of every major RAG‑related resource—tools, papers, benchmarks, tutorials, and more.
+> **Retrieval-Augmented Generation (RAG)** gives a language model access to current, domain-specific knowledge by fetching external context at inference time instead of relying only on what the model learned during training.
 >
-> *Only very short descriptions are provided when essential for clarity.*  *PRs welcome!*
-
+> This list collects the main RAG resources in one place: tools, papers, benchmarks, tutorials, and related material. Descriptions are kept short and only added where they help. Pull requests are welcome.
 
 [![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/mcp?style=flat&logo=reddit&label=subreddit)](https://www.reddit.com/r/mcp/)
 
@@ -62,9 +59,6 @@ CustomGPT.ai, no-code platform for building enterprise-grade RAG applications. C
   - [Community Resources](#community-resources)
 
 
-
-
-
 ## Open Source Tools
 
 - **[CustomGPT.ai](https://github.com/Poll-The-People/customgpt-api-sdks)** - Open-source SDK for building custom RAG applications with enterprise-grade features
@@ -78,23 +72,23 @@ CustomGPT.ai, no-code platform for building enterprise-grade RAG applications. C
 - **[Cognita](https://github.com/truefoundry/cognita)** - Open-source RAG framework for modular applications
 - **[GraphRAG](https://github.com/microsoft/graphrag)** - Microsoft's approach to RAG using knowledge graphs
 - **[Nano-GraphRAG](https://github.com/gusye1234/nano-graphrag)** - Compact GraphRAG solution with core capabilities
-* **[LangChain](https://github.com/langchain-ai/langchain)** — Python/JS agents & chains
-* **[LangChain4j](https://github.com/langchain4j/langchain4j)** — JVM
-* **[LlamaIndex](https://github.com/run-llama/llama_index)** — Data loaders & indices
-* **[Haystack](https://github.com/deepset-ai/haystack)** — Modular pipelines
-* **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** — .NET & Python
-* **[DSPy](https://github.com/stanfordnlp/dspy)** — Declarative pipelines
-* **[Guidance](https://github.com/guidance-ai/guidance)** — Prompt DSL
-* **[Flowise](https://github.com/FlowiseAI/Flowise)** — No‑code builder
-* **[reag](https://github.com/superagent-ai/reag)** — Reasoning Augmented Generation
-* **[Danswer](https://github.com/danswer-ai/danswer)** — Internal Q\&A search
-* **[Neum](https://github.com/NeumTry/NeumAI)** — Creation and synchronization of vector embeddings at large scale
-* **[GPTCache](https://github.com/zilliztech/GPTCache)** — Embedding‑aware cache
-* **[Mastra](https://github.com/mastra-ai/mastra)** The TypeScript AI agent framework. Assistants, RAG, observability. Supports any LLM: GPT-4, Claude, Gemini, Llama
-* **[Letta (MemGPT)](https://github.com/letta-ai/letta)** — Stateful apps
+* **[LangChain](https://github.com/langchain-ai/langchain)** - Python/JS agents & chains
+* **[LangChain4j](https://github.com/langchain4j/langchain4j)** - JVM
+* **[LlamaIndex](https://github.com/run-llama/llama_index)** - Data loaders & indices
+* **[Haystack](https://github.com/deepset-ai/haystack)** - Modular pipelines
+* **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** - .NET & Python
+* **[DSPy](https://github.com/stanfordnlp/dspy)** - Declarative pipelines
+* **[Guidance](https://github.com/guidance-ai/guidance)** - Prompt DSL
+* **[Flowise](https://github.com/FlowiseAI/Flowise)** - No‑code builder
+* **[reag](https://github.com/superagent-ai/reag)** - Reasoning Augmented Generation
+* **[Danswer](https://github.com/danswer-ai/danswer)** - Internal Q\&A search
+* **[Neum](https://github.com/NeumTry/NeumAI)** - Creation and synchronization of vector embeddings at large scale
+* **[GPTCache](https://github.com/zilliztech/GPTCache)** - Embedding‑aware cache
+* **[Mastra](https://github.com/mastra-ai/mastra)** - TypeScript AI agent framework: assistants, RAG, observability. Works with GPT-4, Claude, Gemini, and Llama
+* **[Letta (MemGPT)](https://github.com/letta-ai/letta)** - Stateful apps
 * **[Swiftide](https://github.com/bosun-ai/swiftide)** - Fast, streaming indexing, query, and agentic LLM applications in Rust
-* **[LangGraph](https://github.com/langchain-ai/langgraph)** — Agentic DAGs
-* **[Ragna](https://github.com/Quansight/ragna)** — RAG orchestration framework
+* **[LangGraph](https://github.com/langchain-ai/langgraph)** - Agentic DAGs
+* **[Ragna](https://github.com/Quansight/ragna)** - RAG orchestration framework
 * **[SimplyRetrieve](https://github.com/RCGAI/SimplyRetrieve)** - Lightweight chat AI platform featuring custom knowledge.
 
 ## Embedding Models & Libraries
@@ -110,20 +104,20 @@ CustomGPT.ai, no-code platform for building enterprise-grade RAG applications. C
 * **[Voyage AI Embeddings](https://voyageai.com)**
 * **[BGE family](https://huggingface.co/BAAI/bge-large-en)**
 * **[Nomic Embed Text](https://ollama.com/library/nomic-embed-text)**
-* **[fastText](https://fasttext.cc)** — char n‑gram baseline
+* **[fastText](https://fasttext.cc)** - char n‑gram baseline
 
 
 ## Proprietary Tools
 
-* **[CustomGPT.ai RAG API](https://customgpt.ai/api)** — Enterprise agents, hallucination free.
+* **[CustomGPT.ai RAG API](https://customgpt.ai/api)** - Enterprise agents, hallucination free.
 * **[Pinecone](https://www.pinecone.io/)** - Fully managed vector database service
 * **[LangSmith](https://www.langchain.com/langsmith)** - Platform for building and evaluating LLM applications
 * **[OpenAI Assistants & Retrieval](https://platform.openai.com/docs/assistants)**
-* **[Vectara](https://vectara.com)** — GenAI API
+* **[Vectara](https://vectara.com)** - GenAI API
 * **[Cohere RAG](https://cohere.com/llmu/rag-start)**
 * **[AWS Knowledge Bases for Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-bases.html)**
-* **[Azure AI Search + RAG](https://azure.microsoft.com/en-us/solutions/ai)**
-* **[Google Vertex AI Search & RAG](https://cloud.google.com/vertex-ai?hl=en)**
+* **[Azure AI Search + RAG](https://azure.microsoft.com/en-us/solutions/ai)**
+* **[Google Vertex AI Search & RAG](https://cloud.google.com/vertex-ai?hl=en)**
 * **[IBM watsonx.ai Retrieval](https://www.ibm.com/products/watsonx-ai)**
 * **[NVIDIA NeMo Retriever](https://developer.nvidia.com/nemo)**
 * **[Anthropic Claude Retrieval](https://www.anthropic.com/news/contextual-retrieval)**
@@ -189,10 +183,10 @@ Pick a vector db - [GUIDE](https://benchmark.vectorview.ai/vectordbs.html)
 - **[A Comprehensive Survey of Retrieval-Augmented Generation (RAG)](https://arxiv.org/abs/2410.12837)** - 2024 survey tracing RAG evolution from foundational concepts to current state
 - **[Retrieval-Augmented Generation for AI-Generated Content: A Survey](https://arxiv.org/abs/2402.19473)** - Comprehensive review of RAG techniques for AIGC scenarios
 - **[Evaluation of Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2405.07437)** - Comprehensive overview of RAG evaluation methodologies
-- [(2020)Retrieval‑Augmented Generation for Knowledge‑Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) - Lewis et al. — RAG baseline                   
-- [(2020) REALM](https://arxiv.org/abs/2002.08909)                                                            - Guu et al. — Retriever‑augmented pre‑training 
-- [(2022) Atlas](https://arxiv.org/abs/2208.03299)                                                            - Izacard & Grave — Few‑shot RAG                
-- [(2022) RETRO](https://arxiv.org/abs/2112.04426)                                                            - Borgeaud et al. — Large‑scale retrieval cache 
+- [(2020)Retrieval‑Augmented Generation for Knowledge‑Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) - Lewis et al. - RAG baseline                   
+- [(2020) REALM](https://arxiv.org/abs/2002.08909)                                                            - Guu et al. - Retriever‑augmented pre‑training 
+- [(2022) Atlas](https://arxiv.org/abs/2208.03299)                                                            - Izacard & Grave - Few‑shot RAG                
+- [(2022) RETRO](https://arxiv.org/abs/2112.04426)                                                            - Borgeaud et al. - Large‑scale retrieval cache 
 - [(2024) Benchmarking LLMs in RAG](https://arxiv.org/abs/2403.11308)                                         - Chen et al.                                   
 - [(2024) Reliable, Adaptable & Attributable LMs with Retrieval](https://arxiv.org/abs/2405.06444)            - Dan et al.                                    
 - [(2024) GraphRAG](https://arxiv.org/abs/2403.15857)                                                         - Microsoft Research                            
@@ -274,9 +268,9 @@ More - **[RAG Research Papers Collection](https://github.com/jxzhangjhu/Awesome-
 - **[Cache‑Augmented Generation](https://github.com/hhhuang/CAG)**
 - **[Temporal‑Aware RAG](https://arxiv.org/abs/2404.18053)** - Binary duadic codes and their related codes with a square-root-like lower bound
 - **[Plan‑then‑RAG](https://arxiv.org/abs/2406.12430)** - A Plan-then-Retrieval Augmented Generation for Generative Large Language Models as Decision Makers
-- **[RePlug](https://arxiv.org/abs/2301.12652)** — Retriever‑aware generation
-- **[RETRO](https://arxiv.org/abs/2112.04426)** — Retro‑fitted retrieval
-- **[Streaming RAG](https://github.com/run-llama/cookbook/blob/main/streaming.md)** — Low latency
+- **[RePlug](https://arxiv.org/abs/2301.12652)** - Retriever‑aware generation
+- **[RETRO](https://arxiv.org/abs/2112.04426)** - Retro‑fitted retrieval
+- **[Streaming RAG](https://github.com/run-llama/cookbook/blob/main/streaming.md)** - Low latency
 
 
 ### Multimodal RAG
@@ -352,11 +346,11 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 
 ## Chunking & Pre‑processing
 
-- **[11 Chunking Strategies for RAG — Simplified & Visualized](https://masteringllm.medium.com/11-chunking-strategies-for-rag-simplified-visualized-df0dbec8e373)** - Comprehensive guide covering 11 chunking methods with visual comparisons
+- **[11 Chunking Strategies for RAG - Simplified & Visualized](https://masteringllm.medium.com/11-chunking-strategies-for-rag-simplified-visualized-df0dbec8e373)** - Comprehensive guide covering 11 chunking methods with visual comparisons
 - **[5 Levels of Text Splitting](https://www.linkedin.com/posts/danieljbukowski_the-5-levels-of-text-splitting-for-retrieval-activity-7151917158640275456-jKE0/)** - Hierarchical approach to chunking from basic to advanced
 - **[Semantic Chunking with LlamaIndex](https://docs.llamaindex.ai/en/stable/examples/node_parsers/semantic_chunking/)** - Implementation guide for semantic-based document splitting
 - **[Optimizing Retrieval-Augmented Generation with Advanced Chunking Techniques](https://antematter.io/blogs/optimizing-rag-advanced-chunking-techniques-study)** - Research on optimal chunk sizes for different use cases
-- **[CharacterTextSplitter](https://python.langchain.com/api_reference/text_splitters/character/langchain_text_splitters.character.CharacterTextSplitter.html/)** — fixed‑size
+- **[CharacterTextSplitter](https://python.langchain.com/api_reference/text_splitters/character/langchain_text_splitters.character.CharacterTextSplitter.html/)** - fixed‑size
 - **[RecursiveTextSplitter](https://python.langchain.com/api_reference/text_splitters/character/langchain_text_splitters.character.RecursiveCharacterTextSplitter.html/)**
 - **[SentenceSplitter](https://docs.llamaindex.ai/en/stable/api_reference/node_parsers/sentence_splitter/)** (LlamaIndex)
 - **[Unstructured‑IO loaders](https://github.com/Unstructured-IO/unstructured)**
@@ -365,7 +359,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 - **[Agentic chunking demo](https://youtu.be/8OJC21T2SL4?t=2882)** - The 5 Levels Of Text Splitting For Retrieval
 - **[Chunking Strategies for LLM Applications](https://www.pinecone.io/learn/chunking-strategies/)**
 - **[Evaluating the Ideal Chunk Size for a RAG System using LlamaIndex](https://blog.llamaindex.ai/evaluating-the-ideal-chunk-size-for-a-rag-system-using-llamaindex-6207e5d3fec5)**
-- **[How to Chunk Text Data — A Comparative Analysis](https://towardsdatascience.com/how-to-chunk-text-data-a-comparative-analysis-3858c4a0997a)**
+- **[How to Chunk Text Data - A Comparative Analysis](https://towardsdatascience.com/how-to-chunk-text-data-a-comparative-analysis-3858c4a0997a)**
 
 ### Comparison Guides
 
@@ -377,7 +371,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 
 - **[Embedding Model Comparison: OpenAI vs Cohere vs Open Source](https://blog.timescale.com/blog/evaluating-open-source-vs-openai-embeddings-for-rag-a-how-to-guide/)** - Comprehensive evaluation of commercial and open-source embedding models
 
-- **[Best Embedding Model  — OpenAI / Cohere / Google / E5 / BGE](https://medium.com/@lars.chr.wiik/best-embedding-model-openai-cohere-google-e5-bge-931bfa1962dc/)** - Detailed comparison of top embedding models with performance metrics
+- **[Best Embedding Model  - OpenAI / Cohere / Google / E5 / BGE](https://medium.com/@lars.chr.wiik/best-embedding-model-openai-cohere-google-e5-bge-931bfa1962dc/)** - Detailed comparison of top embedding models with performance metrics
 
 - **[Matryoshka Embeddings for RAG](https://huggingface.co/blog/matryoshka)** - Implementing variable-size embeddings for efficiency
 
@@ -390,15 +384,15 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[RA‑DIT](https://openreview.net/forum?id=22OTbutug9)**
 * **[InstructRetro](https://arxiv.org/abs/2310.07713)**
 * **[FLARE / Active RAG](https://github.com/jzbjyb/FLARE)**
-* **[UltraFeedback](https://arxiv.org/abs/2309.15140)** — RLHF on RAG
-* **[DSI‑T](https://arxiv.org/abs/2212.14024)** — Decoder‑only retrieval
+* **[UltraFeedback](https://arxiv.org/abs/2309.15140)** - RLHF on RAG
+* **[DSI‑T](https://arxiv.org/abs/2212.14024)** - Decoder‑only retrieval
 
 ## Finetuning and Training
 - [Fine-Tuning Llama 2.0 with Single GPU Magic](https://ai.plainenglish.io/fine-tuning-llama2-0-with-qloras-single-gpu-magic-1b6a6679d436)
 - [Practitioners guide to fine-tune LLMs for domain-specific use case](https://cismography.medium.com/practitioners-guide-to-fine-tune-llms-for-domain-specific-use-case-part-1-4561714d874f)
 - [Are You Pre-training your RAG Models on Your Raw Text?](https://medium.com/thirdai-blog/are-you-pre-training-your-rag-models-on-your-raw-text-40f832d87703)
 - [Combine Multiple LoRA Adapters for Llama 2](https://towardsdatascience.com/combine-multiple-lora-adapters-for-llama-2-ea0bef9025cf)
-- [RAG vs Finetuning — Which Is the Best Tool to Boost Your LLM Application?](https://towardsdatascience.com/rag-vs-finetuning-which-is-the-best-tool-to-boost-your-llm-application-94654b1eaba7)
+- [RAG vs Finetuning - Which Is the Best Tool to Boost Your LLM Application?](https://towardsdatascience.com/rag-vs-finetuning-which-is-the-best-tool-to-boost-your-llm-application-94654b1eaba7)
 
 ## Response Quality, and Hallucination
 
@@ -475,7 +469,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[Chunking Optimization](https://medium.com/@ayoubkirouane3/simple-chunking-strategies-for-rag-applications-part-1-d56903b167c5)** - Strategies for optimal text segmentation
 * **[LangFuse](https://github.com/langfuse/langfuse)**
 * **[LangSmith](https://docs.smith.langchain.com)**
-* **[Helicone](https://github.com/Helicone/helicone)** — telemetry
+* **[Helicone](https://github.com/Helicone/helicone)** - telemetry
 * **[WandB RAG guide](https://wandb.ai/wandb-japan/rag-hands-on/reports/Step-for-developing-and-evaluating-RAG-application-with-W-B--Vmlldzo1NzU4OTAx)**
 * **[OpenLLMetry](https://github.com/traceloop/openllmetry)** - Open-source observability for your LLM application, based on OpenTelemetry
 * **[Cost optimisation tips](https://medium.com/madhukarkumar/secrets-to-optimizing-rag-llm-apps-for-better-accuracy-performance-and-lower-cost-da1014127c0a)**
@@ -523,7 +517,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[Building Advanced RAG (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/advanced-retrieval-for-ai/)**
 * **[RAG from Scratch (FreeCodeCamp)](https://www.freecodecamp.org/news/tag/rag//)**
 * **[IBM Generative AI and RAG Course (Coursera)](https://www.coursera.org/learn/generative-ai-llm-architecture-data-preparation)**
-* [**MAGMaR 2024** — Multimodal Augmented Generation (NeurIPS)](https://marworkshop.github.io/neurips24/)
+* [**MAGMaR 2024** - Multimodal Augmented Generation (NeurIPS)](https://marworkshop.github.io/neurips24/)
 * **[ACL 2024 Knowledgeable LMs Tutorial](https://aclanthology.org/2024.acl-tutorials.3)**
 * **[SIGIR 2023 Generative IR Workshop](https://arxiv.org/abs/2306.02887)**
 
@@ -584,14 +578,14 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[Douwe Kiela](https://douwekiela.github.io/)** - Co-author of RAG paper, CEO of Contextual AI
 * **[Gautier Izacard](https://scholar.google.com/citations?user=aL3MllMAAAAJ&hl=en)** - Author of FiD and Atlas papers, Meta AI
 * **[Kelvin Guu](https://www.linkedin.com/in/kelvinguu/)** - Lead author of REALM paper, Google Research
-* **[Douwe Kiela](https://www.linkedin.com/in/douwekiela/)** — Modular RAG, Stanford
-* **[Matei Zaharia](https://www.linkedin.com/in/mateizaharia/)** — DSPy, Databricks
-* **[Akari Asai](https://akariasai.github.io/)** — Dense retrieval research
-* **[Jerry Liu](https://github.com/jerryjliu)** — LlamaIndex
-* **[Harrison Chase](https://github.com/hwchase17)** — LangChain
-* **[Andrej Karpathy](https://twitter.com/karpathy)** — LLM systems
-* **[Jeff Dean](https://www.linkedin.com/in/jeff-dean-8b212555/)** — Google Research
-* **[Artem Yankov](https://github.com/yankov)** — Qdrant
+* **[Douwe Kiela](https://www.linkedin.com/in/douwekiela/)** - Modular RAG, Stanford
+* **[Matei Zaharia](https://www.linkedin.com/in/mateizaharia/)** - DSPy, Databricks
+* **[Akari Asai](https://akariasai.github.io/)** - Dense retrieval research
+* **[Jerry Liu](https://github.com/jerryjliu)** - LlamaIndex
+* **[Harrison Chase](https://github.com/hwchase17)** - LangChain
+* **[Andrej Karpathy](https://twitter.com/karpathy)** - LLM systems
+* **[Jeff Dean](https://www.linkedin.com/in/jeff-dean-8b212555/)** - Google Research
+* **[Artem Yankov](https://github.com/yankov)** - Qdrant
 * **[Alden Do Rosario](https://www.linkedin.com/in/aldendorosario/)** - RAG Influencer, CEO `CustomGPT.ai`  
 
 
